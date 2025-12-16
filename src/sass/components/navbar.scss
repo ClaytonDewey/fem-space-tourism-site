@@ -1,0 +1,9 @@
+@use '../util' as *;
+
+.navbar {
+  display: none;
+
+  &__toggle {
+    margin: 1.5rem clamp(1.5rem, 5vw, 3.5rem);
+  }
+}

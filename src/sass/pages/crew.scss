@@ -1,0 +1,13 @@
+@use '../util' as *;
+
+.crew {
+  background-image: url('../../images/crew/background-crew-mobile.jpg');
+
+  @include breakpoint(tablet) {
+    background-image: url('../../images/crew/background-crew-tablet.jpg');
+  }
+
+  @include breakpoint(desktop) {
+    background-image: url('../../images/crew/background-crew-desktop.jpg');
+  }
+}

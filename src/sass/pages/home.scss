@@ -1,0 +1,14 @@
+@use '../util' as *;
+
+.home {
+  background-image: url('../../images/home/background-home-mobile.jpg');
+
+  @include breakpoint(tablet) {
+    background-image: url('../../images/home/background-home-tablet.jpg');
+    background-position: center center;
+  }
+
+  @include breakpoint(desktop) {
+    background-image: url('../../images/home/background-home-desktop.jpg');
+  }
+}

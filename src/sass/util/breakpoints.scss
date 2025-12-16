@@ -1,9 +1,9 @@
 @use 'sass:map';
 
-// 450px, 768px, 1024px
+// 768px, 1024px
 $breakpoints: (
   'tablet': '48em',
-  'desktop': '64m',
+  'desktop': '64em',
 );
 
 @mixin breakpoint($size) {

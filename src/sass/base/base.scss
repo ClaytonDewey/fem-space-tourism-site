@@ -14,7 +14,29 @@ html {
   box-sizing: border-box;
 }
 
-html,
 body {
-  font-family: var(--ff-condensed);
+  font-family: var(--ff-sans-normal);
+  font-size: var(--fs-400);
+  color: hsl(var(--clr-white));
+  background-color: hsl(var(--clr-blue-900));
+  line-height: 1.5;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: bottom center;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.sr-only {
+  position: absolute;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  width: rem(1);
+  height: rem(1);
+  overflow: hidden;
+  white-space: nowrap;
 }

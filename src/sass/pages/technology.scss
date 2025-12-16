@@ -1,0 +1,13 @@
+@use '../util' as *;
+
+.technology {
+  background-image: url('../../images/technology/background-technology-mobile.jpg');
+
+  @include breakpoint(tablet) {
+    background-image: url('../../images/technology/background-technology-tablet.jpg');
+  }
+
+  @include breakpoint(desktop) {
+    background-image: url('../../images/technology/background-technology-desktop.jpg');
+  }
+}
