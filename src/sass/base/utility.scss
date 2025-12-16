@@ -1,0 +1,10 @@
+@use '../util' as *;
+
+.hidden {
+  display: none !important;
+}
+
+.flex {
+  display: flex;
+  gap: var(--gap, 1rem);
+}
