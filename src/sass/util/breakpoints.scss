@@ -1,0 +1,13 @@
+@use 'sass:map';
+
+// 450px, 768px, 1024px
+$breakpoints: (
+  'tablet': '48em',
+  'desktop': '64m',
+);
+
+@mixin breakpoint($size) {
+  @media (min-width: map.get($breakpoints, $size)) {
+    @content;
+  }
+}

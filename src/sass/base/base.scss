@@ -1,0 +1,20 @@
+@use '../util' as *;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-style: normal;
+  font-weight: normal;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: var(--ff-condensed);
+}
