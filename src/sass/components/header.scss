@@ -1,11 +1,35 @@
 @use '../util' as *;
 
 .logo {
-  margin: 1.5rem clamp(1.5rem, 5vw, 3.5rem);
+  margin: rem(24) clamp(rem(24), 5vw, rem(56));
+
+  svg {
+    height: rem(40);
+    width: rem(40);
+  }
+
+  @include breakpoint(tablet) {
+    svg {
+      height: rem(48);
+      width: rem(48);
+    }
+  }
 }
 
 .header {
-  display: flex;
   justify-content: space-between;
   align-items: center;
+
+  @include breakpoint(desktop) {
+    &::after {
+      content: '';
+      position: relative;
+      display: block;
+      height: rem(1);
+      width: 100%;
+      margin-right: rem(-40);
+      background: hsl(var(--clr-white) / 0.25);
+      order: 1;
+    }
+  }
 }

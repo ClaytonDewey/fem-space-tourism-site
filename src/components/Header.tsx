@@ -1,18 +1,12 @@
 import { Icon } from '../svg';
-import { Button, Navbar } from '.';
+import { Navbar } from '.';
 
 const Header = () => {
   return (
-    <header className='header'>
+    <header className='header flex'>
       <div className='logo'>
         <Icon name='logo' />
       </div>
-      <Button className='btn navbar__toggle' aria-controls='primary-navigation'>
-        <Icon name='hamburger' />
-        <span className='sr-only' aria-expanded='false'>
-          Menu
-        </span>
-      </Button>
       <Navbar />
     </header>
   );
